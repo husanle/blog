@@ -4,9 +4,9 @@ layout: default
 
 # Blog  
 
->1. [Get Minecraft For Free](get-minecraft-for-free)
->2. [YACS1146题解](YACS1146-answer)
->3. [托尔金阅读笔记](tolkien_reading.html)
+>1. [Werewolf Game](werewolf)
+>2. [Get Minecraft For Free](get-minecraft-for-free)
+>3. [YACS1146题解](YACS1146-answer)
 
 
 The webpage will update for a while.
